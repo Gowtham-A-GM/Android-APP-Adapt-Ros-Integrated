@@ -1,9 +1,8 @@
-package com.example.adaptros.db
+package com.example.adaptros.model
 
 import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.Query
-import com.example.adaptros.model.VideoModel
 
 @Dao
 interface VideoDao {

@@ -70,7 +70,7 @@
         android:layout_alignParentLeft="true"
         android:background="@drawable/bg_btn__main"
         android:text="+"
-        android:visibility="gone"
+
         android:textColor="#1E1E1E"
         android:textSize="24dp" />
 

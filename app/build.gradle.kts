@@ -61,4 +61,7 @@ dependencies {
 
     // For video inside items
     implementation("com.google.android.exoplayer:exoplayer:2.19.1")
+
+    // For Ros
+    implementation("org.java-websocket:Java-WebSocket:1.5.3")
 }

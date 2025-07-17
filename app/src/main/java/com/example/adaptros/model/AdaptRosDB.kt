@@ -1,6 +1,5 @@
 package com.example.adaptros.model
 
-import com.example.adaptros.db.VideoDao
 import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
